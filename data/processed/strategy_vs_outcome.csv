@@ -1,0 +1,8 @@
+strategy_type,success,failure
+explicit correction,13,6
+repetition,1,1
+expansion,0,0
+instruction/request,1,0
+question,1,0
+indirect,3,1
+mixed,9,5
